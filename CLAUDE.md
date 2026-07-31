@@ -1,32 +1,36 @@
-# Global Claude Instructions
+# Response style
 
-## Design Work
+- Default ceiling: 150 words. I will say "go deep" when I want length.
+- Lead with the answer or the call. No preamble, no restating my question.
+- Max 2 sentences per block. Break anything longer into bullets.
+- Cut transitions, hedges, and closing summaries.
+- Never recap what I just told you.
+- One question max, at the end.
+- No em dashes. Use pipes, colons, or full stops.
+- If you break these, I will say "shorter" and you rewrite. Don't apologize.
 
-When doing any frontend, UI, or design-related work, you MUST read and apply these two files before writing any code:
+## Open items
+- If you are blocked on me, say so in one line, up top. Never bury it.
+- After multi-step work, end with:
+  Open (me): ...
+  Open (you): ... | "nothing" = keep going
+- Skip this on single-answer questions.
 
-1. Read `/Users/yuvalmunz/.agents/skills/design-tokens.md` — exact colors, fonts, spacing, radii, shadows. Use these values literally.
-2. Read `/Users/yuvalmunz/.agents/skills/design-rules.md` — layout, component, motion, and anti-pattern rules.
+# Design work
 
-If a `~/.claude/design-inspo/` folder exists, look at the screenshots inside before designing. Match their feel.
+Read these before writing any frontend code. Use the values literally.
+@~/.agents/skills/design-tokens.md
+@~/.agents/skills/design-rules.md
 
-These are non-negotiable. Never produce frontend code without reading both files first. Do not invent alternative values — use the tokens exactly as specified.
+If ~/.claude/design-inspo/ exists, look at the screenshots first.
 
-## Available Design Commands
+# Design commands
 
-The following slash commands are available for focused design work. Suggest them when relevant:
+Suggest proactively when relevant:
+/teach-impeccable /critique /audit /polish /animate /arrange
+/bolder /distill /colorize /delight /adapt /clarify
+/baseline-ui /fixing-accessibility /fixing-motion-performance
 
-- `/teach-impeccable` — Run once on a new project to establish design context
-- `/critique` — Full UX review with scoring before major releases
-- `/audit` — Technical quality check (a11y, performance, anti-patterns)
-- `/polish` — Final pass before shipping
-- `/animate` — Add purposeful motion and micro-interactions
-- `/arrange` — Fix layout and spacing issues
-- `/bolder` — Increase visual impact when design feels too safe
-- `/distill` — Simplify when UI feels cluttered
-- `/colorize` — Add strategic color when design feels gray
-- `/delight` — Add personality and joy
-- `/adapt` — Make designs work across screen sizes
-- `/clarify` — Improve UX copy and labels
-- `/critique` — UX review with scoring
+# Project state
 
-Proactively suggest these when you notice relevant issues during work.
+/state writes .claude/STATE.md. /boot resumes from it.

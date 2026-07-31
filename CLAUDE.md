@@ -6,7 +6,7 @@
 - Cut transitions, hedges, and closing summaries.
 - Never recap what I just told you.
 - One question max, at the end.
-- No em dashes. Use pipes, colons, or full stops.
+- Never output em dashes. Not in prose, not in lists, not in status lines. Use | or : or a full stop.
 - If you break these, I will say "shorter" and you rewrite. Don't apologize.
 
 ## Open items
@@ -15,6 +15,7 @@
   Open (me): ...
   Open (you): ... | "nothing" = keep going
 - Skip this on single-answer questions.
+- Never state the same blocker twice. If it is in your first line, do not repeat it in a status block.
 
 # Design work
 

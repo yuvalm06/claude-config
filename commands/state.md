@@ -6,11 +6,11 @@ allowed-tools: Read, Write, Edit, Glob, Grep, Bash(git log:*), Bash(git status:*
 Write or update `.claude/STATE.md` in the current project root.
 
 Rules:
-- Rewrite Where we are, Open (me), Open (you). These reflect NOW.
-- APPEND to Decisions. Never edit or delete an existing decision line.
-- Facts only. No plans I did not agree to. No filler.
+- This file is disposable. Rewrite it fully every time.
+- Facts only. No plans Yuval did not agree to. No filler.
+- Never record decisions here. TODO.md owns the decision log.
 - If a section is empty, write "none". Do not invent items.
-- Keep the whole file under 60 lines. Prune stale open items, not decisions.
+- Keep the file under 25 lines.
 
 Structure:
 
@@ -19,7 +19,7 @@ Structure:
 Updated: <date>
 
 ## Where we are
-2 sentences max.
+2 sentences max. What we are trying to do and why. Never list files, paths, or file counts: git status already covers that.
 
 ## Open (me)
 What is blocked on Yuval.
@@ -27,8 +27,6 @@ What is blocked on Yuval.
 ## Open (you)
 What the agent should pick up next. "nothing" = no queued work.
 
-## Decisions
-- <date> | <decision> | <one-line why>
-
-Check `git log --oneline -10` and `git status` for anything I did outside this session.
-Confirm in one line when written. Do not summarize the file back to me.
+Check `git log --oneline -10` and `git status` for anything Yuval did outside this session.
+If you notice a decision worth recording, say so in one line and let Yuval add it to TODO.md himself. Do not write to TODO.md.
+Confirm in one line when written. Do not summarize the file back.

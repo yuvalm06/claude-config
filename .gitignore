@@ -1,0 +1,5 @@
+*
+!CLAUDE.md
+!commands/
+!commands/*.md
+!.gitignore

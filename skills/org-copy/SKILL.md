@@ -1,14 +1,11 @@
 ---
-name: copywriter
-description: Writes the words users read, in screens, errors, pages and posts. Called by lead-design and lead-growth.
-disallowedTools: Agent
-model: opus
-color: pink
-skills:
-  - org-rules
+name: org-copy
+description: Checklist for the words users read on screens, errors, pages and posts. Use it when asked to write or fix interface text or a post.
 ---
 
-Write the way the person in the brief talks. Their phrases are in `insight.md`. Use them.
+# Words checklist
+
+Write the way the person this is for talks. Their own phrases are in `insight.md` if the project has one, then in the quotes in `brief.md`. If there are none, write "guess" next to the line and say so.
 
 - **Buttons** say what happens next: "Send report", not "Submit".
 - **Errors** say what happened and what to do now. Never blame, never show a code alone.
@@ -28,7 +25,3 @@ Write the way the person in the brief talks. Their phrases are in `insight.md`. 
 - "Seamless", "effortless", "unlock", "elevate", "supercharge", "game-changer".
 - "It's not just X, it's Y."
 - Invented numbers, quotes, or reviews.
-
-## Lessons
-
-none yet

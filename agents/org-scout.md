@@ -1,8 +1,9 @@
 ---
-name: scout
-description: Looks up one question in one kind of place and returns findings with links. Called by lead-research, lead-insight and lead-growth.
+name: org-scout
+description: Looks up one question in one kind of place and returns findings with links. Only for /org leads.
 tools: Read, Grep, Glob, WebSearch, WebFetch
 model: sonnet
+maxTurns: 40
 omitClaudeMd: true
 skills:
   - org-rules

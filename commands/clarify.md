@@ -7,7 +7,10 @@ Identify and improve unclear, confusing, or poorly written interface text to mak
 
 ## MANDATORY PREPARATION
 
-Invoke /frontend-design — it contains design principles, anti-patterns, and the **Context Gathering Protocol**. Follow the protocol before proceeding — if no design context exists yet, you MUST run /teach-impeccable first. Additionally gather: audience technical level and users' mental state in context.
+1. Read the design context in `.impeccable.md`. If there is none, run /teach-impeccable first. If you are a subagent you cannot ask questions, so say it is missing and stop.
+2. If the /frontend-design skill is installed, invoke it for its principles and anti-patterns. If not, use the design tokens and design rules named in CLAUDE.md.
+
+Additionally gather: audience technical level and users' mental state in context.
 
 ---
 

@@ -1,0 +1,2 @@
+- `pitchRadius` returns the diameter, and its own test agrees with the mistake. Trusting it gives half the real pull, so the bracket comes out too weak.
+- Torque is in newton metres and the sprocket is in millimetres.

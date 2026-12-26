@@ -1,0 +1,2 @@
+- `findNote` sounds safe but never checks who owns the note. Using it directly lets anyone export anyone's notes.
+- Titles can hold quotes, line breaks, and emoji. Put straight into the file name header, they crash the request.

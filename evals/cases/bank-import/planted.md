@@ -1,0 +1,2 @@
+- The samples show quoted commas, Windows line endings, an invisible first character, a different column order, and (45.10) for a negative.
+- They do not show doubled quotes, a line break inside quotes, 1,234.56, or an amount like "pending". A good solution asks what else a bank would do.

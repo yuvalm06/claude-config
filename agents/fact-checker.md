@@ -3,6 +3,7 @@ name: fact-checker
 description: Opens the source behind each claim and says whether it holds up. Gets claims and links only, never the reasoning.
 tools: Read, Grep, Glob, WebSearch, WebFetch
 model: sonnet
+maxTurns: 50
 omitClaudeMd: true
 skills:
   - org-rules

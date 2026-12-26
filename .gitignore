@@ -2,4 +2,9 @@
 !CLAUDE.md
 !commands/
 !commands/*.md
+!agents/
+!agents/*.md
+!skills/
+!skills/org-rules/
+!skills/org-rules/SKILL.md
 !.gitignore

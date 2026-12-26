@@ -32,6 +32,12 @@ Suggest proactively when relevant:
 /bolder /distill /colorize /delight /adapt /clarify
 /baseline-ui /fixing-accessibility /fixing-motion-performance
 
+# Org
+
+/org <idea> runs a project through the teams: brief, direction, build, check, launch, retro. Only I start it.
+Suggest it for a new product or a feature with several parts. Never for a small fix.
+Any agent also works alone, by name: "use red-team on this plan".
+
 # Project state
 
 /state writes .claude/STATE.md. /boot resumes from it.

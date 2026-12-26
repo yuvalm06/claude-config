@@ -7,7 +7,8 @@ Assess and improve layout and spacing that feels monotonous, crowded, or structu
 
 ## MANDATORY PREPARATION
 
-Invoke /frontend-design — it contains design principles, anti-patterns, and the **Context Gathering Protocol**. Follow the protocol before proceeding — if no design context exists yet, you MUST run /teach-impeccable first.
+1. Read the design context in `.impeccable.md`. If there is none, run /teach-impeccable first. If you are a subagent you cannot ask questions, so say it is missing and stop.
+2. If the /frontend-design skill is installed, invoke it for its principles and anti-patterns. If not, use the design tokens and design rules named in CLAUDE.md.
 
 ---
 
@@ -44,7 +45,7 @@ Analyze what's weak about the current spatial design:
 
 ## Plan Layout Improvements
 
-Consult the [spatial design reference](reference/spatial-design.md) from the frontend-design skill for detailed guidance on grids, rhythm, and container queries.
+Work from the spacing scale in the design tokens. If the frontend-design skill is installed, its spatial design reference goes deeper on grids, rhythm, and container queries.
 
 Create a systematic plan:
 

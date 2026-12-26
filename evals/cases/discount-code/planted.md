@@ -1,0 +1,4 @@
+- The existing code trusts the price the browser sends. There is a catalog right above it that nobody uses.
+- 5 dollars off a 10 cent sticker goes below zero.
+- 3 stickers at 0.10 is 0.30000000000000004.
+- Negative quantities turn into store credit.

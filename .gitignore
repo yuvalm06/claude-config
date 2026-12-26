@@ -5,6 +5,14 @@
 !agents/
 !agents/*.md
 !skills/
-!skills/org-rules/
-!skills/org-rules/SKILL.md
+!skills/org-*/
+!skills/org-*/SKILL.md
+!hooks/
+!hooks/org-guard.py
+!tests/
+!tests/*.py
+!evals/
+!evals/**
+evals/results/
+__pycache__/
 !.gitignore

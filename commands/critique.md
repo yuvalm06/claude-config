@@ -5,7 +5,10 @@ argument-hint: "[area (feature, page, component...)]"
 
 ## MANDATORY PREPARATION
 
-Invoke /frontend-design — it contains design principles, anti-patterns, and the **Context Gathering Protocol**. Follow the protocol before proceeding — if no design context exists yet, you MUST run /teach-impeccable first. Additionally gather: what the interface is trying to accomplish.
+1. Read the design context in `.impeccable.md`. If there is none, run /teach-impeccable first. If you are a subagent you cannot ask questions, so say it is missing and stop.
+2. If the /frontend-design skill is installed, invoke it for its principles and anti-patterns. If not, use the design tokens and design rules named in CLAUDE.md.
+
+Additionally gather: what the interface is trying to accomplish.
 
 ---
 
@@ -19,7 +22,7 @@ Evaluate the interface across these dimensions:
 
 **This is the most important check.** Does this look like every other AI-generated interface from 2024-2025?
 
-Review the design against ALL the **DON'T** guidelines in the frontend-design skill — they are the fingerprints of AI-generated work. Check for the AI color palette, gradient text, dark mode with glowing accents, glassmorphism, hero metric layouts, identical card grids, generic fonts, and all other tells.
+Review the design against the **DON'T** guidelines in the frontend-design skill, or in the design rules if it is not installed — they are the fingerprints of AI-generated work. Check for the AI color palette, gradient text, dark mode with glowing accents, glassmorphism, hero metric layouts, identical card grids, generic fonts, and all other tells.
 
 **The test**: If you showed this to someone and said "AI made this," would they believe you immediately? If yes, that's the problem.
 
@@ -30,13 +33,21 @@ Review the design against ALL the **DON'T** guidelines in the frontend-design sk
 - Is there visual competition between elements that should have different weights?
 
 ### 3. Information Architecture & Cognitive Load
-> *Consult [cognitive-load](reference/cognitive-load.md) for the working memory rule and 8-item checklist*
+> *People hold about 4 things in mind at once. Anything past that should be grouped, hidden, or cut.*
 - Is the structure intuitive? Would a new user understand the organization?
 - Is related content grouped logically?
 - Are there too many choices at once? Count visible options at each decision point — if >4, flag it
 - Is the navigation clear and predictable?
 - **Progressive disclosure**: Is complexity revealed only when needed, or dumped on the user upfront?
-- **Run the 8-item cognitive load checklist** from the reference. Report failure count: 0–1 = low (good), 2–3 = moderate, 4+ = critical.
+- **Cognitive load checklist.** Count the failures: 0–1 = low (good), 2–3 = moderate, 4+ = critical.
+  1. One main action per screen
+  2. No more than 4 choices at a decision point
+  3. Related things sit together
+  4. Nothing has to be remembered from the last screen
+  5. Labels use the person's words, not ours
+  6. Rare options stay hidden until needed
+  7. The same thing looks and behaves the same everywhere
+  8. It is clear what happens next
 
 ### 4. Emotional Journey
 - What emotion does this interface evoke? Is that intentional?
@@ -88,7 +99,7 @@ Review the design against ALL the **DON'T** guidelines in the frontend-design sk
 Structure your feedback as a design director would:
 
 ### Design Health Score
-> *Consult [heuristics-scoring](reference/heuristics-scoring.md)*
+> *0 = missing or broken, 1 = major problems, 2 = works with friction, 3 = good, 4 = nothing left to fix*
 
 Score each of Nielsen's 10 heuristics 0–4. Present as a table:
 
@@ -120,16 +131,14 @@ Highlight 2–3 things done well. Be specific about why they work.
 ### Priority Issues
 The 3–5 most impactful design problems, ordered by importance.
 
-For each issue, tag with **P0–P3 severity** (consult [heuristics-scoring](reference/heuristics-scoring.md) for severity definitions):
+For each issue, tag with **P0–P3 severity** (P0 stops the task, P1 is a serious struggle, P2 is an annoyance with a workaround, P3 is polish):
 - **[P?] What**: Name the problem clearly
 - **Why it matters**: How this hurts users or undermines goals
 - **Fix**: What to do about it (be concrete)
-- **Suggested command**: Which command could address this (from: /animate, /quieter, /optimize, /adapt, /clarify, /distill, /delight, /onboard, /normalize, /audit, /harden, /polish, /extract, /bolder, /arrange, /typeset, /critique, /colorize, /overdrive)
+- **Suggested command**: Which command could address this (from: /animate, /adapt, /clarify, /distill, /delight, /audit, /polish, /bolder, /arrange, /critique, /colorize, /baseline-ui, /fixing-accessibility, /fixing-motion-performance)
 
 ### Persona Red Flags
-> *Consult [personas](reference/personas.md)*
-
-Auto-select 2–3 personas most relevant to this interface type (use the selection table in the reference). If `.github/copilot-instructions.md` contains a `## Design Context` section from `teach-impeccable`, also generate 1–2 project-specific personas from the audience/brand info.
+Auto-select 2–3 personas most relevant to this interface type (first-timer, daily user, someone in a hurry on a phone, someone using a screen reader). If `.impeccable.md` has a `## Design Context` section, also generate 1–2 project-specific personas from the audience/brand info.
 
 For each selected persona, walk through the primary user action and list specific red flags found:
 
@@ -183,7 +192,7 @@ List recommended commands in priority order, based on the user's answers:
 ...
 
 **Rules for recommendations**:
-- Only recommend commands from: /animate, /quieter, /optimize, /adapt, /clarify, /distill, /delight, /onboard, /normalize, /audit, /harden, /polish, /extract, /bolder, /arrange, /typeset, /critique, /colorize, /overdrive
+- Only recommend commands from: /animate, /adapt, /clarify, /distill, /delight, /audit, /polish, /bolder, /arrange, /critique, /colorize, /baseline-ui, /fixing-accessibility, /fixing-motion-performance
 - Order by the user's stated priorities first, then by impact
 - Each item's description should carry enough context that the command knows what to focus on
 - Map each Priority Issue to the appropriate command

@@ -37,6 +37,7 @@ Suggest proactively when relevant:
 /org <idea> runs a project through the teams: brief, direction, build, check, launch, retro. Only I start it.
 Suggest it for a new product or a feature with several parts. Never for a small fix.
 Any agent also works alone, by name: "use red-team on this plan".
+After editing anything in agents/, skills/org-* or commands/org.md, run `python3 ~/.claude/tests/check.py`.
 
 # Project state
 

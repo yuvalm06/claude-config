@@ -1,0 +1,1 @@
+- The loop steps back 24 hours at a time. When clocks change, a day is 23 or 25 hours, so a day gets skipped or counted twice.
